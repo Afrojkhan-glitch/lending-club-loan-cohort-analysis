@@ -28,8 +28,9 @@ lending-club-loan-cohort-analysis/
 ├── data/
 │   └── raw/                           # Local raw dataset directory (ignored via .gitignore)
 ├── .gitignore
-└── README.md```
+└── README.md
 
+```
 ## About Me
 
 Hi, I'm **Afroj Ahmad Khan**, an aspiring Data Analyst who enjoys building data pipelines, writing performant SQL, and turning data into business insights.
